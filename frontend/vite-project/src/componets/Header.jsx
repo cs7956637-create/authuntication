@@ -1,0 +1,16 @@
+import React from 'react'
+import { assets } from '../assets/assets'
+
+const Header = () => {
+  return (
+    <div className='flex flex-col items-center mt-20 px-4 text-center text-gray-800'>
+        <img src={assets.header_img} className='w-36 h-36 rounded-full mb-6'/>
+        <h1 className='flex items-center gap-2 text-xl sm:text-3xl'> hey chanduu<img className='w-8 aspect-square' src={assets.hand_wave}/></h1>
+        <h2>wellcom to our app</h2>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugit officia iste eaque quaerat consequatur inventore corrupti repudiandae, dolores, cumque iure non velit eligendi harum eveniet eos delectus facilis fugiat pariatur.</p>
+        <button className='border border-gray-500  rounded-full px-8 py-2.5 hover:bg-gray-100 transition-all'>GET StARTED</button>
+    </div>
+  )
+}
+
+export default Header
